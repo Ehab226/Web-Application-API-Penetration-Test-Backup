@@ -39,11 +39,12 @@ The team will build a local DVWA lab with Docker Compose, map the application an
 
 | Member | GitHub |
 |---|---|
-| Mahmoud Amr Sherif Ahmed | [@Mahmoud-Amr30](https://github.com/Mahmoud-Amr30) |
-| Ehab Gaber Abdellatif | [@Ehab226](https://github.com/Ehab226) |
-| Mohamed Monir Mahmoud | [@mohamedmonir375-hue](https://github.com/mohamedmonir375-hue) |
 | Abdullah Mosad Abdullah | [@zer0-sCripTF](https://github.com/zer0-sCripTF) |
+| Ehab Gaber Abdellatif | [@Ehab226](https://github.com/Ehab226) |
+| Mahmoud Amr Sherif Ahmed | [@Mahmoud-Amr30](https://github.com/Mahmoud-Amr30) |
+| Mohamed Monir Mahmoud | [@mohamedmonir375-hue](https://github.com/mohamedmonir375-hue) |
 | Seifeldin Shady Abdelsalam | [@Seifeldinshady](https://github.com/Seifeldinshady) |
+| Sondos Ali Abdelaziz | [@sondosali-51](https://github.com/sondosali-51) |
 | Sondos | Full name and GitHub profile pending |
 
 No final task ownership is implied by this roster. Assign owners and reviewers in GitHub Issues / Projects.
