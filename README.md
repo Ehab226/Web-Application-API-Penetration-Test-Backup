@@ -28,7 +28,7 @@ The team will build a local DVWA lab with Docker Compose, map the application an
 | Team size | 6 members |
 | Target | Confirmed: DVWA |
 | Deployment approach | Docker Compose selected; actual deployment still pending evidence |
-| XMind maps | Both maps completed by the team |
+| XMind maps | Both maps completed by @zer0-sCripTF |
 | Phase 0 start | Saturday, 2026-11-07 (planned start; work remains open) |
 | Phase 0 team target | Sunday, 2026-11-15 (reported by project owner) |
 | Architecture submission | Overdue; current instructor acceptance/format must be reconfirmed |
